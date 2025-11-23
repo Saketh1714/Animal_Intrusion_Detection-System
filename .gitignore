@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+backend/.env
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large files
+saved_images/
+*.pt
+best*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+.npmrc
